@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import 'screens/beranda_screen.dart';
+import 'screens/profil_screens.dart';
 
 class KampusKuApp extends StatelessWidget {
   const KampusKuApp({super.key});
@@ -15,7 +15,7 @@ class KampusKuApp extends StatelessWidget {
           seedColor: const Color.fromARGB(255, 255, 0, 0),
         ),
       ),
-      home: const BerandaScreen(),
+      home: const ProfilScreen(),
     );
   }
 }
