@@ -1,10 +1,23 @@
 import 'package:flutter/material.dart';
-import 'package:intl/date_symbol_data_local.dart';
+import 'app_routes.dart';
 
-import 'app.dart';
+void main() => runApp(const KampusKuApp());
 
-Future<void> main() async {
-  WidgetsFlutterBinding.ensureInitialized();
-  await initializeDateFormatting('id_ID');
-  runApp(const KampusKuApp());
+class KampusKuApp extends StatelessWidget {
+  const KampusKuApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      debugShowCheckedModeBanner: false,
+      title: 'Kampusku',
+      theme: ThemeData(
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.indigo),
+      ),
+      initialRoute: AppRoutes.home,
+      onGenerateRoute: AppRoutes.generate,
+      onUnknownRoute: (settings) => AppRoutes.generate(settings),
+    );
+  }
 }
+
